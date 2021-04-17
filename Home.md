@@ -4,7 +4,9 @@ Hier behandel ik mijn opdrachten en proces van Blok Tech. (frontend-2 backend en
 
 
 ## Project Tech:
-- 
+- [[Jobstories bij concept]]
+- [[Requirements list]]
+- [[Uitwerking concept]]
 
 
 
