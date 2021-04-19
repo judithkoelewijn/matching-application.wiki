@@ -7,6 +7,8 @@ Hier behandel ik mijn opdrachten en proces van Blok Tech. (frontend-2 backend en
 - [[Jobstories bij het concept]]
 - [[Requirements list]]
 - [[Uitwerking concept]]
+- [[Wireflows (nog aan te vullen)]]
+
 
 
 
