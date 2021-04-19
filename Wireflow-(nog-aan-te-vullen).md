@@ -1,1 +1,1 @@
-![Wireflow](/Users/judithkoelewijn/Downloads/IMG_6271.HEIC)
+/Users/judithkoelewijn/Downloads/IMG_6271.jpg
