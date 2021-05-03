@@ -30,12 +30,13 @@ When a form is send and the button is pressed the content is packed into a **HTT
 
 **Fetch:** the interface through which browser JS can make HTTP request. 
 
-fetch("example/data.txt").then(response => {
+```fetch("example/data.txt").then(response => {
 console.log(response.status);
 // → 200
 console.log(response.headers.get("Content-Type"));
 // → text/plain
 });
+```
 
 Calling fetch returns a promise that resolves to a Response object holding information about the server’s response, such as its status code and its headers. To get at the actual content of a response, you can use its text method.
 
