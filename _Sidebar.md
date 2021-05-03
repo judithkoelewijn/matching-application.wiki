@@ -11,6 +11,8 @@
 4.  [[Formatters and Linters]]
 5.  [[Git research]]
 
-### Frontend Development Summaries
+### Frontend Development
 1.  [[Chapter 4 and Chapter 13]]
 2.  [[Chapter 15 and Chapter 18]]
+3.  [[Codeplan]]
+
