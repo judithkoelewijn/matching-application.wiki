@@ -1,0 +1,8 @@
+### Concept
+1.  [[Jobstories bij het concept]]
+2.  [[Requirements list]]
+3.  [[Uitwerking concept]]
+4.  [[Wireflow (nog aan te vullen)]]
+
+### Research
+1.  [[Progressive Enhancement]]
