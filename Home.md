@@ -10,7 +10,11 @@ Hier behandel ik mijn opdrachten en proces van Blok Tech. (frontend-2 backend en
 - [[Wireflow (nog aan te vullen)]]
 
 ##Research:
-
+1.  [[Progressive Enhancement]]
+2.  [[Development tooling research]]
+3.  [[Template Engines]]
+4.  [[Formatters and Linters]]
+5.  [[Git research]]
 
 
 
