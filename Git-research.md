@@ -43,6 +43,9 @@ Committed: the data is safely stored in your local database. (done)
 
 Mijn Git strategie (gebaseerd op de theorie die ik nu doorgenomen heb, dus misschien wijzigt mijn strategie hierin nog). Wat belangrijk is, is het vaak maken van een backup. Verder is het belangrijk om een workflow te kiezen , je hebt distributed en branch workflows. Bij het maken van commit Messages is 50-75 karakters gemiddeld goed, om op de eerste regel een korte samenvatting van je wijzigingen te geven. Het is verder belangrijk om up to date te blijven, vaak commits te maken en hier Messages aan toe te voegen. Ik denk dat ik gebruik ga maken van issues in plaats van projecten, omdat in de theorie dit duidelijk behandeld wordt en dit bij blok tech op Github ook gebruikt wordt en goed werkt. Je kan hier gelijk bij en dit gelijk zien. 
 
+(2e versie:)
+Na het werken met Git ben ik tot de volgende conclusie gekomen: Ik heb Github Desktop geïnstalleerd, en dit samen gezet met terminal en VS code. Wanneer ik nu wijzigingen maak in VS Code kan ik deze zien, en pushen naar Github. Verder kan ik op Github Desktop dan weer zien welke wijzigingen er zijn geweest en deze online naar mijn repository pushen. Dit had ik eerst nog niet voor elkaar, ik had er wel onderzoek naar gedaan maar nu klopt alles daadwerkelijk en werkt het. Wel zo fijn. 
+
 
 Geraadpleegde bronnen:
 https://git-scm.com/book/en/v2
