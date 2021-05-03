@@ -6,10 +6,10 @@ Ik heb onderzoek gedaan naar de volgende template engines:
 
 EJS werd in de voorbeelden van backend veel gebruikt en vooral behandeld als voorbeeld. Hierdoor was ik geneigd om voor EJS te kiezen, omdat ik dan denk 'dan kan ik de voorbeelden volgen en meewerken'. Maar na het bekijken en installeren van EJS kwam ik erachter dat ik het helemaal geen fijne documentatie en manier van schrijven vond. Het implementeren van het template met <% en if statements hierdoor vond ik onwijs verwarrend en helemaal niet als 'clean code' aanvoelen. 
 
-```<% if (user) { %>
+<% if (user) { %>
   <h2><%= user.name %></h2>
-<% } %>
-```
+<% } %> 
+
 
 ## Pug
 
