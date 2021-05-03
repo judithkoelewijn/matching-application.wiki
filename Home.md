@@ -9,6 +9,8 @@ Hier behandel ik mijn opdrachten en proces van Blok Tech. (frontend-2 backend en
 - [[Uitwerking concept]]
 - [[Wireflow (nog aan te vullen)]]
 
+##Research:
+
 
 
 
