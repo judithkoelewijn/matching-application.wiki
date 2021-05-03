@@ -9,7 +9,7 @@ Hier behandel ik mijn opdrachten en proces van Blok Tech. (frontend-2 backend en
 - [[Uitwerking concept]]
 - [[Wireflow (nog aan te vullen)]]
 
-##Research:
+## Research:
 1.  [[Progressive Enhancement]]
 2.  [[Development tooling research]]
 3.  [[Template Engines]]
