@@ -10,3 +10,6 @@
 3.  [[Template Engines]]
 4.  [[Formatters and Linters]]
 5.  [[Git research]]
+
+### Frontend Development Summaries
+1.  [[]]
