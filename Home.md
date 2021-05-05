@@ -8,6 +8,7 @@ Hier behandel ik mijn opdrachten en proces van Blok Tech. (frontend-2 backend en
 - [[Requirements list]]
 - [[Uitwerking concept]]
 - [[Wireflow (nog aan te vullen)]]
+- [[Codeplan]]
 
 ## Research:
 1.  [[Progressive Enhancement]]
