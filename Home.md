@@ -24,7 +24,11 @@ Hier behandel ik mijn opdrachten en proces van Blok Tech. (frontend-2 backend en
 
 
 ## Frontend Development 2
-
+1.  [[Chapter 4 and Chapter 13]]
+2.  [[Chapter 15 and Chapter 18]]
+3.  [[Codeplan]]
+4.  [[Scope]]
+5.  [[Context]]
 
 
 
