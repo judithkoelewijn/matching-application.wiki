@@ -19,7 +19,9 @@ Hier behandel ik mijn opdrachten en proces van Blok Tech. (frontend-2 backend en
 
 
 
-## Backend Development
+## Backend Development (research):
+1.  [[Template Engines]]
+2.  [[Git research]]
 
 
 
