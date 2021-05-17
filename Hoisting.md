@@ -46,3 +46,8 @@ const a; // Throws SyntaxError: Missing initializer in const declaration
 ```
 
 Het is dus belangrijk om het een gewoonte te maken om variabelen te declareren en initialiseren voor gebruik in JavaScript.
+
+
+JavaScript Hoisting. (z.d.). W3Schools. Geraadpleegd op 17 mei 2021, van https://www.w3schools.com/js/js_hoisting.asp
+
+Hoisting - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2021, 28 april). MDN. https://developer.mozilla.org/en-US/docs/Glossary/Hoisting?retiredLocale=nl
