@@ -18,7 +18,7 @@ document.getElementByID('idname').
 ```
 Almost everything about the DOM can be changed. For example with replaceChild to replace a child node with another one.
 
-We can change the styling of an attribute with style="color:green">Green link With Cascading Style Sheets (CSS) we can style our HTML.
+We can change the styling of an attribute with ``style="color:green"``>Green link With Cascading Style Sheets (CSS) we can style our HTML.
 
 ``Math.sin`` and ``Math.cos`` are useful for finding points that lie on a circle around point (0.0) with a radius of one.
 
