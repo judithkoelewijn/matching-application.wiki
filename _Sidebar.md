@@ -14,8 +14,9 @@
 ### Frontend Development
 1.  [[Chapter 4 and Chapter 13]]
 2.  [[Chapter 15 and Chapter 18]]
-3.  [[Chapter 5]]
-4.  [[Codeplan]]
-5.  [[Scope]]
-6.  [[Context]]
+3.  [[Chapter 14]]
+4.  [[Chapter 5]]
+5.  [[Codeplan]]
+6.  [[Scope]]
+7.  [[Context]]
 
