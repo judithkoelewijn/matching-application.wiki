@@ -21,3 +21,5 @@
 7.  [[Scope]]
 8.  [[Context]]
 9.  [[Hoisting]]
+10. [[Closures]]
+
