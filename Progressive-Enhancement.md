@@ -58,9 +58,7 @@ list-style: none; position: relative;
 Met de CSS styling op de code is de navigatie visueel sterker, en ziet de navigatie er mooi uit. De gebruiker heeft een betere gebruikerservaring. Maar... uiteindelijk is het doel en de handeling ook te behalen zonder de CSS. Met alleen laag 1 kan de gebruiker dus ook uit de voeten. 
 
 **Laag 3: JavaScript**
-```JavaScript
-<script type=“text/javascript”> $(document).ready(function() { $(‘input’).hide(); $(‘ol’).sortable({items: ‘li’, update: function(event, ui) { var new_order = $(‘ol’).sortable(‘toArray’); $.each(new_order, function(i, element) { $(‘input[name=‘+element+’]‘).attr(‘value’, i+1); }); $.post(“save_order.php”, { ‘new_order’: $(‘form’).serialize() }) } }); }); </script>
-```
+
 Met het toevoegen van de JavaScript kan de gebruiker drag an drop gebruiken. De functionaliteit maakt het makkelijker in gebruik voor de gebruikers. Maar ook hier, de eerste laag alleen geeft de functionaliteit ook al beschikbaar. 
 
 
@@ -89,6 +87,8 @@ Geraadpleegde bronnen:
 MND Contributers. (2020, 21 April). Progressive Enhancement. Geraadpleegd van https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
 
 Free Code Camp. (2018, 21 April). What is Progressive Enhancement, and why it matters. Geraadpleegd van https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+
+Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 
 
 
