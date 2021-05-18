@@ -63,45 +63,8 @@ Met de CSS styling op de code is de navigatie visueel sterker, en ziet de naviga
 ```
 Met het toevoegen van de JavaScript kan de gebruiker drag an drop gebruiken. De functionaliteit maakt het makkelijker in gebruik voor de gebruikers. Maar ook hier, de eerste laag alleen geeft de functionaliteit ook al beschikbaar. 
 
-```
-<script type=“text/javascript”>
-        $(document).ready(function() {
-            $(‘input’).hide();
-            $(‘ol’).sortable({items: ‘li’,
-                update: function(event, ui) {
-                    var new_order = $(‘ol’).sortable(‘toArray’);
-                    $.each(new_order, function(i, element) {
-                        $(‘input[name=‘+element+’]‘).attr(‘value’, i+1);
-                    });
-                    $.post(“save_order.php”, {
-                        ‘new_order’: $(‘form’).serialize()
-                    })
-                }
-            });
-        });
-    </script>
-```
 
-```
-<script type=“text/javascript”>
-        $(document).ready(function() {
-            $(‘input’).hide();
-            $(‘ol’).sortable({items: ‘li’,
-                update: function(event, ui) {
-                    var new_order = $(‘ol’).sortable(‘toArray’);
-                    $.each(new_order, function(i, element) {
-                        $(‘input[name=‘+element+’]‘).attr(‘value’, i+1);
-                    });
-                    $.post(“save_order.php”, {
-                        ‘new_order’: $(‘form’).serialize()
-                    })
-                }
-            });
-        });
-    </script>
-```
-
-```
+```JavaScript
 <script type=“text/javascript”>
         $(document).ready(function() {
             $(‘input’).hide();
